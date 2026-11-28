@@ -17,7 +17,7 @@ py-carbon==1.0.4
 aiofiles==25.1.0
 pandas
 certifi==2026.7.22
-uvloop==0.21.0; sys_platform == 'linux'
+uvloop==0.23.0; sys_platform == 'linux'
 recordclass==0.24
 pipe==2.0
 topggpy==1.4.0
